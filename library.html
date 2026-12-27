@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library, TACET</title><meta name="description" content="Ask the drug labels and kidney guides. Every answer shows its source.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f2e34c'/%3E%3Cpath d='M5 9v14M27 9v14M5 16h22' stroke='%232b1533' stroke-width='3'/%3E%3Cpath d='M5 16h22' stroke='%232b1533' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main" class="wrap page">
+
+<h1>Ask the library</h1>
+<p class="lead" id="intro">Official drug labels and kidney guides. Every claim comes with the sentence it rests on. If the library has no answer, neither does TACET.</p>
+<form class="askform" id="form"><label class="sr" for="q">Your question</label><input id="q" required minlength="3" maxlength="400" placeholder="Can someone with severe kidney disease take metformin?"><button class="btn">Ask</button></form>
+<div class="chips" id="examples"></div>
+<div class="stack" id="out" style="margin-top:1.6rem" aria-live="polite"></div>
+</main>
+<script type="module" src="library.js"></script>
+</body>
+</html>

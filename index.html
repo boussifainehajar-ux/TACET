@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TACET: kidney-safe prescribing when the lab value is missing</title><meta name="description" content="A clinical reasoning prototype that knows when to stay silent.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f2e34c'/%3E%3Cpath d='M5 9v14M27 9v14M5 16h22' stroke='%232b1533' stroke-width='3'/%3E%3Cpath d='M5 16h22' stroke='%232b1533' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="main">
+
+<section class="hero wrap">
+  <h1 class="record">Rosa, 71, takes <span class="drug" data-drug="metformin">metformin</span>, <span class="drug" data-drug="lisinopril">lisinopril</span> and <span class="drug" data-drug="gabapentin">gabapentin</span>. Her creatinine is <span class="value" id="value"><span class="rest" role="img" aria-label="not measured"></span></span></h1>
+  <div class="scrub">
+    <div>
+      <label for="cr">Drag to fill the gap</label>
+      <div class="strip" id="strip" aria-hidden="true"></div>
+      <input class="over" id="cr" type="range" min="0" max="40" value="0">
+      <div class="ends"><span>Not measured</span><span>Kidneys work less well →</span></div>
+      <p class="lead">Most prescribing checks assume the kidney result is there. TACET is built for the days it is not: it says what is certain, what is still open, and which single test would settle it.</p>
+      <div class="cta"><a class="btn" href="consult.html">Open a consultation</a><a class="btn alt" href="triage.html">Play the triage test</a></div>
+    </div>
+    <ul class="verdicts" id="verdicts" aria-live="polite"></ul>
+  </div>
+</section>
+<section class="band white"><div class="wrap">
+  <h2>Three kinds of AI, each playing only when it has something to say</h2>
+  <p class="lead">In an orchestral score, <i>tacet</i> tells a player to stay silent for a passage. The thick bar is the sign for that rest.</p>
+  <table class="score">
+    <thead><tr><td></td><th scope="col">No kidney result</th><th scope="col">Two results that disagree</th><th scope="col">Result is back</th><th scope="col">A question outside the library</th></tr></thead>
+    <tbody>
+    <tr><th scope="row"><span class="who">Rules</span>Prolog</th><td class="plays" data-bar="No kidney result">Asks for creatinine, and names the medicines waiting for it</td><td class="plays" data-bar="Two results that disagree">Shows the conflict and refuses to pick a side</td><td class="plays" data-bar="Result is back">Gives a verdict with its proof</td><td data-bar="A question outside the library"><span class="rest" aria-hidden="true"></span>No rule covers it</td></tr>
+    <tr><th scope="row"><span class="who">Risk</span>Machine learning</th><td class="plays" data-bar="No kidney result">Estimates how likely reduced kidney function is</td><td class="plays" data-bar="Two results that disagree">Offers the same estimate, as a second clue</td><td data-bar="Result is back"><span class="rest" aria-hidden="true"></span>A measurement beats a guess</td><td data-bar="A question outside the library"><span class="rest" aria-hidden="true"></span>Not its job</td></tr>
+    <tr><th scope="row"><span class="who">Sources</span>Retrieval and language model</th><td class="plays" data-bar="No kidney result">Quotes the label behind each open rule</td><td class="plays" data-bar="Two results that disagree">Quotes the label behind each open rule</td><td class="plays" data-bar="Result is back">Answers questions with checked quotes</td><td data-bar="A question outside the library"><span class="rest" aria-hidden="true"></span>No source, no answer</td></tr>
+    </tbody>
+  </table>
+</div></section>
+<section class="band dark"><div class="wrap">
+  <h2>Tested on real people, including where it fell short</h2>
+  <div class="figures" id="figures"></div>
+  <div class="cta"><a class="btn" style="background:var(--citron);color:var(--ink)" href="results.html">See every result</a></div>
+</div></section>
+<section class="band"><div class="wrap plain">
+  <h2>What it cannot do</h2>
+  <ul class="lead"><li>It knows 32 medicines. For anything else it says so and applies no rule.</li><li>It covers adults only, and American drug labels, which can differ from local ones.</li><li>One blood test does not diagnose chronic kidney disease. That needs results over at least three months.</li><li>No clinician has validated it.</li></ul>
+</div></section>
+</main>
+<script type="module" src="index.js"></script>
+</body>
+</html>

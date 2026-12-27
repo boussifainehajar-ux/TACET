@@ -1,0 +1,12 @@
+[
+{"id":"amina","name":"Amina, 71","title":"The missing result","story":"No creatinine on file. She also takes ibuprofen from the pharmacy.",
+ "record":{"facts":{"age":71,"sex":"female","weight":68,"diabetes":"yes","otc_nsaid":"yes","heart_failure":"no"},"risk":{"sbp":152,"dbp":78,"hypertension":"yes","bmi":27.5},"drugs":["metformin","lisinopril","hydrochlorothiazide"]}},
+{"id":"karim","name":"Karim, 66","title":"The record that disagrees with itself","story":"The file says eGFR 88. His creatinine says 21.",
+ "record":{"facts":{"age":66,"sex":"male","weight":82,"creatinine":3.1,"egfr":88,"diabetes":"yes","heart_failure":"no","otc_nsaid":"no"},"risk":{"hypertension":"yes"},"drugs":["metformin","allopurinol","amlodipine"]}},
+{"id":"lea","name":"Léa, 58","title":"The wrong unit","story":"Creatinine typed as 150, almost certainly in µmol/L.",
+ "record":{"facts":{"age":58,"sex":"female","weight":60,"creatinine":150,"otc_nsaid":"no"},"risk":{"hypertension":"yes"},"drugs":["gabapentin","famotidine","losartan"]}},
+{"id":"marc","name":"Marc, 74","title":"A reason to stop, a reason to stay","story":"Heart failure, low clearance, and medicines that help one and strain the other.",
+ "record":{"facts":{"age":74,"sex":"male","weight":70,"creatinine":2.6,"potassium":5.1,"diabetes":"yes","heart_failure":"yes","otc_nsaid":"no"},"risk":{"hypertension":"yes"},"drugs":["empagliflozin","lisinopril","spironolactone","furosemide"]}},
+{"id":"sofia","name":"Sofia, 34","title":"The question nobody asked","story":"Healthy kidneys. The missing fact is not a lab value.",
+ "record":{"facts":{"age":34,"sex":"female","weight":61,"creatinine":0.7,"otc_nsaid":"no","diabetes":"no"},"risk":{},"drugs":["losartan"]}}
+]

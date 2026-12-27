@@ -1,0 +1,19 @@
+// Real clicks in a browser. Needs Node and Playwright, and TACET running on port 8000:  node tests/ui_check.js [lib]
+const { chromium } = require('playwright');const U='http://localhost:8000/';let bad=0;
+const ok=(n,c,x='')=>{console.log((c?'PASS ':'FAIL ')+n+(x?'  -> '+x:''));if(!c)bad++;};
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1360,height:850}});const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>m.type()==='error'&&errs.push(m.text()));
+const T=async s=>(await p.locator(s).allInnerTexts()).join(' ').replace(/\s+/g,' ');
+const step=async(n,f)=>{try{await f()}catch(e){ok(n,false,e.message.split('\n')[0])}};
+await step('home',async()=>{await p.goto(U);await p.waitForSelector('#verdicts li');const a=await T('#verdicts');await p.fill('#cr','35');await p.waitForTimeout(500);const c=await T('#verdicts');ok('Home: slider changes the verdicts',a!==c&&/contraindicated/i.test(c),c.slice(0,130));});
+await step('consult',async()=>{await p.goto(U+'consult.html');await p.waitForSelector('.drugrow');const a=await T('#results');ok('Consultation: Amina asks for creatinine',/creatinine/i.test(a));ok('Consultation: ML estimate shown while value is missing',/%/.test(a)&&/chance|risk|estimate/i.test(a));
+ await p.fill('#f-creatinine','2.1');await p.waitForTimeout(1500);const c=await T('.drugrow:has-text("metformin")');ok('Consultation: typing creatinine 2.1 settles metformin',/contraindicated/i.test(c),c.slice(0,100));
+ const n=await p.locator('.drugrow').count();await p.fill('#add','gabapentin');await p.click('#addbtn');await p.waitForTimeout(1200);ok('Consultation: add a medicine',await p.locator('.drugrow').count()===n+1);
+ await p.click('[data-remove="gabapentin"]');await p.waitForTimeout(1200);ok('Consultation: remove a medicine',await p.locator('.drugrow').count()===n);
+ await p.click('#cases button[data-id=karim]');await p.waitForTimeout(1500);ok('Consultation: Karim shows the contradiction',/contradicts itself/i.test(await T('#results')));
+ await p.click('#cases button[data-id=lea]');await p.waitForTimeout(1500);const l=await T('#results');ok('Consultation: Lea wrong unit is flagged',/mol\/L/.test(l));});
+await step('triage',async()=>{await p.goto(U+'triage.html');await p.waitForSelector('.person');ok('Triage: 24 people',await p.locator('.person').count()===24);ok('Triage: reveal locked before 6 picks',await p.isDisabled('#go'));for(let i=0;i<6;i++)await p.click(`[data-id="${i}"]`);await p.click('#go');await p.waitForSelector('.outcome');ok('Triage: reveal gives a score',true,(await T('.outcome')).slice(0,110));});
+await step('results',async()=>{await p.goto(U+'results.html');await p.waitForSelector('#rag .chart');ok('Results: charts drawn from reports',await p.locator('svg[role=img]').count()>=3,(await p.locator('.chart').count())+' cards');});
+if(process.argv[2]==='lib')await step('library',async()=>{for(const [q,f] of [['Is ibuprofen advised in advanced renal disease?','answer'],['How do I treat a snake bite?','silence']]){await p.goto(U+'library.html');await p.fill('#q',q);await p.click('#form button');const t0=Date.now();
+ await p.waitForFunction(()=>{const o=document.querySelector('#out');return o&&!o.querySelector('[aria-busy=true],.loading,.wait')&&o.innerText.length>60},null,{timeout:200000});let prev='';for(let i=0;i<90;i++){const t=await T('#out');if(t===prev&&i>3&&!/reading|searching|looking|writing/i.test(t.slice(0,90)))break;prev=t;await p.waitForTimeout(2000);}
+ console.log(`LIBRARY ${f} after ${Math.round((Date.now()-t0)/1000)}s: ${(await T('#out')).slice(0,700)}`);await p.screenshot({path:`docs/screenshots/d-library-${f}.png`,fullPage:true});}});
+ok('No JavaScript errors',errs.length===0,errs.join('|'));await b.close();console.log(bad?bad+' FAILED':'ALL PASSED');})();
