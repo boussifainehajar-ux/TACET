@@ -1,0 +1,121 @@
+Automated tests, 2026-12-26
+
+== test_engine.py
+tests/test_engine.py::test_metformin_thresholds[29-contraindicated] PASSED [  6%]
+tests/test_engine.py::test_metformin_thresholds[30-adjust] PASSED        [ 12%]
+tests/test_engine.py::test_metformin_thresholds[44-adjust] PASSED        [ 18%]
+tests/test_engine.py::test_metformin_thresholds[45-none] PASSED          [ 25%]
+tests/test_engine.py::test_prolog_and_python_compute_the_same_egfr PASSED [ 31%]
+tests/test_engine.py::test_cockcroft_gault PASSED                        [ 37%]
+tests/test_engine.py::test_missing_creatinine_is_unknown_and_asked_for PASSED [ 43%]
+tests/test_engine.py::test_contradiction_is_not_resolved_silently PASSED [ 50%]
+tests/test_engine.py::test_disagreeing_readings_still_decide_when_they_agree_on_the_rule PASSED [ 56%]
+tests/test_engine.py::test_wrong_unit_is_quarantined PASSED              [ 62%]
+tests/test_engine.py::test_triple_whammy_needs_three_different_drugs PASSED [ 68%]
+tests/test_engine.py::test_verdicts_never_soften_as_kidneys_get_worse[female] PASSED [ 75%]
+tests/test_engine.py::test_verdicts_never_soften_as_kidneys_get_worse[male] PASSED [ 81%]
+tests/test_engine.py::test_scope_and_unknown_drugs PASSED                [ 87%]
+tests/test_engine.py::test_tension_is_reported PASSED                    [ 93%]
+tests/test_engine.py::test_settled_verdicts_never_change_when_facts_arrive PASSED [100%]
+============================= 16 passed in 28.89s ==============================
+
+== test_kb.py
+tests/test_kb.py::test_quote_is_in_the_label[metformin_severe] PASSED    [  2%]
+tests/test_kb.py::test_quote_is_in_the_label[metformin_moderate] PASSED  [  4%]
+tests/test_kb.py::test_quote_is_in_the_label[sitagliptin_dose] PASSED    [  6%]
+tests/test_kb.py::test_quote_is_in_the_label[empagliflozin_glycaemic] PASSED [  8%]
+tests/test_kb.py::test_quote_is_in_the_label[empagliflozin_volume] PASSED [ 10%]
+tests/test_kb.py::test_quote_is_in_the_label[ibuprofen_advanced] PASSED  [ 13%]
+tests/test_kb.py::test_quote_is_in_the_label[naproxen_severe] PASSED     [ 15%]
+tests/test_kb.py::test_quote_is_in_the_label[meloxicam_severe] PASSED    [ 17%]
+tests/test_kb.py::test_quote_is_in_the_label[celecoxib_advanced] PASSED  [ 19%]
+tests/test_kb.py::test_quote_is_in_the_label[nsaid_pregnancy] PASSED     [ 21%]
+tests/test_kb.py::test_quote_is_in_the_label[ras_pregnancy] PASSED       [ 23%]
+tests/test_kb.py::test_quote_is_in_the_label[lisinopril_dose] PASSED     [ 26%]
+tests/test_kb.py::test_quote_is_in_the_label[enalapril_dose] PASSED      [ 28%]
+tests/test_kb.py::test_quote_is_in_the_label[dual_ras] PASSED            [ 30%]
+tests/test_kb.py::test_quote_is_in_the_label[triple_whammy] PASSED       [ 32%]
+tests/test_kb.py::test_quote_is_in_the_label[nsaid_ras] PASSED           [ 34%]
+tests/test_kb.py::test_quote_is_in_the_label[potassium_sparing_supplement] PASSED [ 36%]
+tests/test_kb.py::test_quote_is_in_the_label[potassium_ras] PASSED       [ 39%]
+tests/test_kb.py::test_quote_is_in_the_label[spironolactone_ras] PASSED  [ 41%]
+tests/test_kb.py::test_quote_is_in_the_label[trimethoprim_potassium] PASSED [ 43%]
+tests/test_kb.py::test_quote_is_in_the_label[lithium_diuretic] PASSED    [ 45%]
+tests/test_kb.py::test_quote_is_in_the_label[lithium_nsaid] PASSED       [ 47%]
+tests/test_kb.py::test_quote_is_in_the_label[lithium_ras] PASSED         [ 50%]
+tests/test_kb.py::test_quote_is_in_the_label[spironolactone_hyperkalaemia] PASSED [ 52%]
+tests/test_kb.py::test_quote_is_in_the_label[spironolactone_start] PASSED [ 54%]
+tests/test_kb.py::test_quote_is_in_the_label[spironolactone_low] PASSED  [ 56%]
+tests/test_kb.py::test_quote_is_in_the_label[lithium_severe] PASSED      [ 58%]
+tests/test_kb.py::test_quote_is_in_the_label[gabapentin_dose] PASSED     [ 60%]
+tests/test_kb.py::test_quote_is_in_the_label[pregabalin_dose] PASSED     [ 63%]
+tests/test_kb.py::test_quote_is_in_the_label[tramadol_interval] PASSED   [ 65%]
+tests/test_kb.py::test_quote_is_in_the_label[rivaroxaban_very_low] PASSED [ 67%]
+tests/test_kb.py::test_quote_is_in_the_label[rivaroxaban_low] PASSED     [ 69%]
+tests/test_kb.py::test_quote_is_in_the_label[apixaban_dose] PASSED       [ 71%]
+tests/test_kb.py::test_quote_is_in_the_label[allopurinol_dose] PASSED    [ 73%]
+tests/test_kb.py::test_quote_is_in_the_label[colchicine_severe] PASSED   [ 76%]
+tests/test_kb.py::test_quote_is_in_the_label[digoxin_renal] PASSED       [ 78%]
+tests/test_kb.py::test_quote_is_in_the_label[digoxin_hypokalaemia] PASSED [ 80%]
+tests/test_kb.py::test_quote_is_in_the_label[atenolol_dose] PASSED       [ 82%]
+tests/test_kb.py::test_quote_is_in_the_label[famotidine_dose] PASSED     [ 84%]
+tests/test_kb.py::test_quote_is_in_the_label[alendronate_low] PASSED     [ 86%]
+tests/test_kb.py::test_quote_is_in_the_label[nitrofurantoin_low] PASSED  [ 89%]
+tests/test_kb.py::test_quote_is_in_the_label[trimethoprim_low] PASSED    [ 91%]
+tests/test_kb.py::test_quote_is_in_the_label[trimethoprim_half] PASSED   [ 93%]
+tests/test_kb.py::test_quote_is_in_the_label[methotrexate_renal] PASSED  [ 95%]
+tests/test_kb.py::test_quote_is_in_the_label[methotrexate_pregnancy] PASSED [ 97%]
+tests/test_kb.py::test_rule_ids_are_unique PASSED                        [100%]
+============================== 46 passed in 0.99s ==============================
+
+== test_rag.py
+tests/test_rag.py::test_chunks_keep_every_sentence PASSED                [ 14%]
+tests/test_rag.py::test_checker_accepts_a_faithful_statement PASSED      [ 28%]
+tests/test_rag.py::test_checker_rejects_new_numbers_wrong_topics_and_missing_sentences PASSED [ 42%]
+tests/test_rag.py::test_search_limits_itself_to_the_drug_that_was_named PASSED [ 57%]
+tests/test_rag.py::test_far_away_question_is_met_with_silence PASSED     [ 71%]
+tests/test_rag.py::test_without_a_language_model_answers_are_verbatim PASSED [ 85%]
+tests/test_rag.py::test_model_answers_are_filtered PASSED                [100%]
+============================== 7 passed in 3.74s ===============================
+
+== test_risk.py
+tests/test_risk.py::test_saved_model_reproduces_the_reported_auc PASSED  [ 25%]
+tests/test_risk.py::test_train_and_test_people_do_not_overlap PASSED     [ 50%]
+tests/test_risk.py::test_explanation_adds_up_to_the_prediction PASSED    [ 75%]
+tests/test_risk.py::test_missing_inputs PASSED                           [100%]
+============================== 4 passed in 3.68s ===============================
+
+== test_api.py
+tests/test_api.py::test_every_demo_case_runs PASSED                      [  7%]
+tests/test_api.py::test_estimate_disappears_once_the_value_is_known PASSED [ 14%]
+tests/test_api.py::test_bad_input_is_refused[bad0] PASSED                [ 21%]
+tests/test_api.py::test_bad_input_is_refused[bad1] PASSED                [ 28%]
+tests/test_api.py::test_bad_input_is_refused[bad2] PASSED                [ 35%]
+tests/test_api.py::test_bad_input_is_refused[bad3] PASSED                [ 42%]
+tests/test_api.py::test_bad_input_is_refused[bad4] PASSED                [ 50%]
+tests/test_api.py::test_triage_never_leaks_the_answer_before_the_reveal PASSED [ 57%]
+tests/test_api.py::test_missing_prolog_is_explained PASSED               [ 64%]
+tests/test_api.py::test_pages_are_served[] PASSED                        [ 71%]
+tests/test_api.py::test_pages_are_served[consult.html] PASSED            [ 78%]
+tests/test_api.py::test_pages_are_served[library.html] PASSED            [ 85%]
+tests/test_api.py::test_pages_are_served[triage.html] PASSED             [ 92%]
+tests/test_api.py::test_pages_are_served[results.html] PASSED            [100%]
+============================== 14 passed in 7.09s ==============================
+
+== Browser check (tests/ui_check.js)
+PASS Home: slider changes the verdicts  -> gabapentin Adjust or review lisinopril Adjust or review metformin Contraindicated eGFR (kidney function) 13
+PASS Consultation: Amina asks for creatinine
+PASS Consultation: ML estimate shown while value is missing
+PASS Consultation: typing creatinine 2.1 settles metformin  -> metformin biguanide Contraindicated
+PASS Consultation: add a medicine
+PASS Consultation: remove a medicine
+PASS Consultation: Karim shows the contradiction
+PASS Consultation: Lea wrong unit is flagged
+PASS Triage: 24 people
+PASS Triage: reveal locked before 6 picks
+PASS Triage: reveal gives a score  -> 2 of 6 found by you 4 of 6 found by the model’s top six 1.5 of 6 average for random picks
+PASS Results: charts drawn from reports  -> 10 cards
+LIBRARY answer after 59s: Answer Treatment with ibuprofen tablets is not recommended in patients with advanced renal disease. Therefore, treatment with ibuprofen tablets is not recommended in these patients with advanced renal disease. Ibuprofen label, warnings, FDA (openFDA), 2026 Generated by qwen2.5:3b, every statement checked. Compare each sentence with its quote: the wording can still miss a nuance. Passages that were read Ibuprofen label, warnings similarity 0.76 Ibuprofen label, precautions similarity 0.73 Ibuprofen label, drug interactions similarity 0.72 Ibuprofen label, precautions similarity 0.72 Ibuprofen label, drug interactions similarity 0.71
+LIBRARY silence after 8s: No answer Nothing in the library is close enough to this question. The closest passages, for transparency Trimethoprim Sulfa label, precautions similarity 0.23 Rivaroxaban label, boxed warning similarity 0.21 Nitrofurantoin label, precautions similarity 0.15 Nitrofurantoin label, precautions similarity 0.14 Apixaban label, dosage and administration similarity 0.28
+PASS No JavaScript errors
+ALL PASSED

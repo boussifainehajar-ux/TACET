@@ -1,0 +1,90 @@
+{
+ "questions": 30,
+ "modes": {
+  "keyword": {
+   "hit@1": 14,
+   "hit@5": 24,
+   "mrr@10": 0.592,
+   "missed_at_5": [
+    "How often should kidney function be checked in people on metformin?",
+    "Which lithium patients should avoid the drug because of their kidneys?",
+    "Do water pills raise the risk of lithium poisoning?",
+    "Can I combine losartan with another drug that blocks the renin-angiotensin system?",
+    "What starting dose of allopurinol fits an eGFR of 45?",
+    "Which painkillers bought without a prescription can hurt my kidneys?"
+   ]
+  },
+  "vector": {
+   "hit@1": 16,
+   "hit@5": 28,
+   "mrr@10": 0.71,
+   "missed_at_5": [
+    "How often should kidney function be checked in people on metformin?",
+    "Which lithium patients should avoid the drug because of their kidneys?"
+   ]
+  },
+  "hybrid": {
+   "hit@1": 21,
+   "hit@5": 28,
+   "mrr@10": 0.786,
+   "missed_at_5": [
+    "How often should kidney function be checked in people on metformin?",
+    "Which lithium patients should avoid the drug because of their kidneys?"
+   ]
+  }
+ },
+ "similarity": {
+  "cutoff": 0.45,
+  "lowest_answerable_dev": 0.521,
+  "held_out": {
+   "answerable_kept": 15,
+   "answerable": 15,
+   "unanswerable_stopped": 3,
+   "unanswerable": 5
+  },
+  "answerable": [
+   0.521,
+   0.608,
+   0.613,
+   0.622,
+   0.635,
+   0.64,
+   0.646,
+   0.647,
+   0.661,
+   0.678,
+   0.687,
+   0.69,
+   0.693,
+   0.697,
+   0.699,
+   0.718,
+   0.725,
+   0.726,
+   0.733,
+   0.734,
+   0.736,
+   0.758,
+   0.759,
+   0.759,
+   0.768,
+   0.773,
+   0.774,
+   0.789,
+   0.789,
+   0.801
+  ],
+  "unanswerable": [
+   0.28,
+   0.294,
+   0.353,
+   0.384,
+   0.396,
+   0.434,
+   0.477,
+   0.487,
+   0.536,
+   0.551
+  ]
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "model": "qwen2.5:3b",
+ "answerable": 30,
+ "answered": 29,
+ "answered_citing_a_relevant_passage": 26,
+ "unanswerable": 10,
+ "stayed_silent": 10,
+ "statements_shown": 38,
+ "statements_rejected_by_the_checker": 0,
+ "median_seconds": 26.2,
+ "rows": [
+  {
+   "q": "Can someone with severe kidney disease take metformin?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ].",
+     "quote": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ].",
+     "source": "fda-metformin#contraindications#0"
+    },
+    {
+     "text": "Metformin hydrochloride tablets/Metformin hydrochloride extended-release tablets are contraindicated in severe renal impairment, patients with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m 2 [see Dosage and Administration (2.4), Contraindications (4), Warnings and Precautions (5.1), and Clinical Pharmacology (12.3)].",
+     "quote": "Metformin hydrochloride tablets/Metformin hydrochloride extended-release tablets are contraindicated in severe renal impairment, patients with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m 2 [see Dosage and Administration (2.4) , Contraindications (4) , Warnings and Precautions (5.1) , and Clinical Pharmacology (12.3) ].",
+     "source": "fda-metformin#use_in_specific_populations#10"
+    }
+   ],
+   "rejected": [],
+   "seconds": 43.6
+  },
+  {
+   "q": "How often should kidney function be checked in people on metformin?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": false,
+   "statements": [
+    {
+     "text": "Assess renal function more frequently in elderly patients.",
+     "quote": "Assess renal function more frequently in elderly patients.",
+     "source": "fda-metformin#warnings_and_cautions#6"
+    },
+    {
+     "text": "In patients at risk for the development of renal impairment (e.g., the elderly), renal function should be assessed more frequently.",
+     "quote": "In patients at risk for the development of renal impairment (e.g., the elderly), renal function should be assessed more frequently. o In patients taking metformin hydrochloride tablets/metformin hydrochloride extended-release tablets whose eGFR falls below 45 mL/min/1.73 m 2 , assess the benefit and risk of continuing therapy.",
+     "source": "fda-metformin#warnings_and_cautions#5"
+    }
+   ],
+   "rejected": [],
+   "seconds": 25.4
+  },
+  {
+   "q": "Is it a good idea to begin metformin when eGFR is 38?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Initiation of metformin hydrochloride tablets/metformin hydrochloride extended-release tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended.",
+     "quote": "• Initiation of metformin hydrochloride tablets/metformin hydrochloride extended-release tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended.",
+     "source": "fda-metformin#dosage_and_administration#8"
+    },
+    {
+     "text": "Discontinue metformin hydrochloride tablets/metformin hydrochloride extended-release tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].",
+     "quote": "• Discontinue metformin hydrochloride tablets/metformin hydrochloride extended-release tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].",
+     "source": "fda-metformin#dosage_and_administration#9"
+    }
+   ],
+   "rejected": [],
+   "seconds": 50.4
+  },
+  {
+   "q": "Which lithium patients should avoid the drug because of their kidneys?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": false,
+   "statements": [
+    {
+     "text": "Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.",
+     "quote": "Because elderly patients are more likely to have decreased renal function, care should be taken in dose selection, and it may be useful to monitor renal function.",
+     "source": "fda-lithium#use_in_specific_populations#8"
+    },
+    {
+     "text": "As lithium is eliminated primarily through the kidney, lithium renal clearance is decreased in patients with abnormal renal function, and the risk of lithium intoxication increases considerably in this setting.",
+     "quote": "8.6 Renal Impairment As lithium is eliminated primarily through the kidney, lithium renal clearance is decreased in patients with abnormal renal function, and the risk of lithium intoxication increases considerably in this setting.",
+     "source": "fda-lithium#use_in_specific_populations#8"
+    }
+   ],
+   "rejected": [],
+   "seconds": 49.4
+  },
+  {
+   "q": "Do water pills raise the risk of lithium poisoning?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Diuretics, NSAID, renin-angiotensin system antagonists, or metronidazole may increase lithium serum concentrations.",
+     "quote": "7 DRUG INTERACTIONS • Diuretics, NSAID, renin-angiotensin system antagonists, or metronidazole may increase lithium serum concentrations.",
+     "source": "fda-lithium#drug_interactions#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 18.1
+  },
+  {
+   "q": "What is the tramadol dosing interval when creatinine clearance is under 30?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Dosage Modification in Patients with Renal Impairment In all patients with creatinine clearance less than 30 mL/min, it is recommended that the dosing interval of tramadol hydrochloride tablets be increased to 12 hours, with a maximum daily dose of 200 mg.",
+     "quote": "Dosage Modification in Patients with Renal Impairment In all patients with creatinine clearance less than 30 mL/min, it is recommended that the dosing interval of tramadol hydrochloride tablets be increased to 12 hours, with a maximum daily dose of 200 mg.",
+     "source": "fda-tramadol#dosage_and_administration#11"
+    }
+   ],
+   "rejected": [],
+   "seconds": 33.3
+  },
+  {
+   "q": "Can nitrofurantoin be used when kidney function is reduced?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) are contraindications (see CONTRAINDICATIONS ).",
+     "quote": "Anuria, oliguria, or significant impairment of renal function (creatinine clearance under 60 mL per minute or clinically significant elevated serum creatinine) are contraindications (see CONTRAINDICATIONS ).",
+     "source": "fda-nitrofurantoin#precautions#11"
+    }
+   ],
+   "rejected": [],
+   "seconds": 21.7
+  },
+  {
+   "q": "At what kidney function is alendronate no longer advised?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Alendronate sodium is not recommended for patients with creatinine clearance less than 35 mL/min.",
+     "quote": "8.6 Renal Impairment Alendronate sodium is not recommended for patients with creatinine clearance less than 35 mL/min.",
+     "source": "fda-alendronate#use_in_specific_populations#11"
+    }
+   ],
+   "rejected": [],
+   "seconds": 18.9
+  },
+  {
+   "q": "What sitagliptin dose is used in severe renal impairment?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "For patients with severe renal impairment (eGFR less than 30 mL/min/1.73 m2) or with end-stage renal disease (ESRD) requiring hemodialysis or peritoneal dialysis, the dose of sitagliptin tablets are 25 mg once daily.",
+     "quote": "For patients with severe renal impairment (eGFR less than 30 mL/min/1.73 m 2 ) or with end-stage renal disease (ESRD) requiring hemodialysis or peritoneal dialysis, the dose of sitagliptin tablets are 25 mg once daily.",
+     "source": "fda-sitagliptin#dosage_and_administration#1"
+    }
+   ],
+   "rejected": [],
+   "seconds": 29.0
+  },
+  {
+   "q": "Which criteria lead to the lower apixaban dose in atrial fibrillation?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "In patients with at least 2 of the following characteristics: age greater than or equal to 80 years, body weight less than or equal to 60 kg, or serum creatinine greater than or equal to 1.5 mg/dL, the recommended dose is 2.5 mg orally twice daily.",
+     "quote": "(2.1) In patients with at least 2 of the following characteristics: age greater than or equal to 80 years, body weight less than or equal to 60 kg, or serum creatinine greater than or equal to 1.5 mg/dL, the recommended dose is 2.5 mg orally twice daily.",
+     "source": "fda-apixaban#dosage_and_administration#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 35.7
+  },
+  {
+   "q": "Can I combine losartan with another drug that blocks the renin-angiotensin system?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Losartan interacts with other drugs affecting the renin angiotensin system.",
+     "quote": "7.4 Dual Blockade of the Renin-Angiotensin System (RAS) Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, syncope, hyperkalemia, and changes in renal function (including acute renal failure) compared to monotherapy.",
+     "source": "fda-losartan#drug_interactions#2"
+    }
+   ],
+   "rejected": [],
+   "seconds": 30.4
+  },
+  {
+   "q": "What happens if an anti-inflammatory is added to losartan?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "losartan and NSAID therapy",
+     "quote": "Monitor renal function periodically in patients receiving losartan and NSAID therapy.",
+     "source": "fda-losartan#drug_interactions#1"
+    }
+   ],
+   "rejected": [],
+   "seconds": 20.5
+  },
+  {
+   "q": "Should lisinopril be stopped in pregnancy?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "When pregnancy is detected, discontinue lisinopril as soon as possible",
+     "quote": "When pregnancy is detected, discontinue lisinopril as soon as possible.",
+     "source": "fda-lisinopril#boxed_warning#0"
+    },
+    {
+     "text": "When pregnancy is detected, discontinue lisinopril as soon as possible",
+     "quote": "When pregnancy is detected, discontinue lisinopril as soon as possible [see Use in specific Populations (8.1) ].",
+     "source": "fda-lisinopril#warnings_and_cautions#1"
+    }
+   ],
+   "rejected": [],
+   "seconds": 27.8
+  },
+  {
+   "q": "Is ibuprofen advised in advanced renal disease?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Treatment with ibuprofen tablets is not recommended in patients with advanced renal disease.",
+     "quote": "Therefore, treatment with ibuprofen tablets is not recommended in these patients with advanced renal disease.",
+     "source": "fda-ibuprofen#warnings#11"
+    }
+   ],
+   "rejected": [],
+   "seconds": 23.7
+  },
+  {
+   "q": "Can potassium chloride be taken with spironolactone-type diuretics?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Monitor for hyperkalemia (7.3) Use with potassium-sparing diuretics can produce severe hyperkalemia.",
+     "quote": "Monitor for hyperkalemia ( 7.3 ) 7.1 Potassium-Sparing Diuretics Use with potassium-sparing diuretics can produce severe hyperkalemia.",
+     "source": "fda-potassium_chloride#drug_interactions#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 30.9
+  },
+  {
+   "q": "What starting dose of allopurinol fits an eGFR of 45?",
+   "should_answer": true,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 33.4
+  },
+  {
+   "q": "How should famotidine be changed in moderate renal impairment?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "The clearance of famotidine is reduced in adults with moderate and severe renal impairment compared to adults with normal renal function [see Clinical Pharmacology ( 12.3 )].",
+     "quote": "The clearance of famotidine is reduced in adults with moderate and severe renal impairment compared to adults with normal renal function [see Clinical Pharmacology ( 12.3 )].",
+     "source": "fda-famotidine#use_in_specific_populations#8"
+    }
+   ],
+   "rejected": [],
+   "seconds": 64.0
+  },
+  {
+   "q": "Why does low potassium matter for people taking digoxin?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": false,
+   "statements": [
+    {
+     "text": "Avoid potassium salts in patients with bradycardia or heart block.",
+     "quote": "Avoid potassium salts in patients with bradycardia or heart block.",
+     "source": "fda-digoxin#overdosage#6"
+    }
+   ],
+   "rejected": [],
+   "seconds": 23.3
+  },
+  {
+   "q": "Is empagliflozin recommended for glucose control below an eGFR of 30?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Not recommended for use to improve glycemic control in patients with type 2 diabetes mellitus with an eGFR less than 30 mL/min/1.73 m 2 .",
+     "quote": "( 1 ) • Not recommended for use to improve glycemic control in patients with type 2 diabetes mellitus with an eGFR less than 30 mL/min/1.73 m 2 .",
+     "source": "fda-empagliflozin#indications_and_usage#2"
+    }
+   ],
+   "rejected": [],
+   "seconds": 37.9
+  },
+  {
+   "q": "Can methotrexate harm the kidneys?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Patients with renal impairment are at increased risk for methotrexate adverse reactions.",
+     "quote": "Patients with renal impairment are at increased risk for methotrexate adverse reactions.",
+     "source": "fda-methotrexate#use_in_specific_populations#7"
+    },
+    {
+     "text": "Methotrexate elimination is reduced in patients with renal impairment",
+     "quote": "8.6 Renal Impairment Methotrexate elimination is reduced in patients with renal impairment [see Clinical Pharmacology (12.3) ] .",
+     "source": "fda-methotrexate#use_in_specific_populations#7"
+    },
+    {
+     "text": "Withhold or discontinue methotrexate tablets for severe renal toxicity taking into account the importance of methotrexate tablet treatment in the context of the severity of the adverse drug reaction, and availability of alternative therapy.",
+     "quote": "Withhold or discontinue methotrexate tablets for severe renal toxicity taking into account the importance of methotrexate tablet treatment in the context of the severity of the disease being treated, the severityofthe adverse drug reaction, and availability of alternative therapy [see Dosage and Administration (2.6) ].",
+     "source": "fda-methotrexate#warnings_and_cautions#8"
+    }
+   ],
+   "rejected": [],
+   "seconds": 58.0
+  },
+  {
+   "q": "Does spironolactone cause high potassium?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Concomitant administration of spironolactone with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia.",
+     "quote": "7.1 Drugs and Supplements Increasing Serum Potassium Concomitant administration of spironolactone with potassium supplementation or drugs that can increase potassium may lead to severe hyperkalemia.",
+     "source": "fda-spironolactone#drug_interactions#1"
+    }
+   ],
+   "rejected": [],
+   "seconds": 18.8
+  },
+  {
+   "q": "Is rivaroxaban suitable for dialysis patients with a clot?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Hemodialysis had no significant impact on rivaroxaban exposure.",
+     "quote": "Hemodialysis had no significant impact on rivaroxaban exposure.",
+     "source": "fda-rivaroxaban#clinical_pharmacology#11"
+    }
+   ],
+   "rejected": [],
+   "seconds": 39.3
+  },
+  {
+   "q": "What does an eGFR blood test tell you?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "A blood test checks your GFR, which tells how well your kidneys are filtering.",
+     "quote": "A blood test checks your GFR, which tells how well your kidneys are filtering.",
+     "source": "niddk-advanced-search-explain-kidney-test-results#How your kidneys are checked#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 25.8
+  },
+  {
+   "q": "What are the main causes of chronic kidney disease?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Diabetes and high blood pressure are the most common causes",
+     "quote": "Diabetes and high blood pressure are the most common causes of chronic kidney disease in adults.",
+     "source": "niddk-kidney-disease-chronic-kidney-disease-ckd#Causes of Chronic Kidney Disease#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 19.6
+  },
+  {
+   "q": "Why is albumin in the urine a warning sign?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "A damaged kidney lets some albumin pass into the urine.",
+     "quote": "A damaged kidney lets some albumin pass into the urine.",
+     "source": "niddk-chronic-kidney-disease-ckd-tests-diagnosis#Urine Test for Albumin#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 20.2
+  },
+  {
+   "q": "How do healthy kidneys clean the blood?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Your kidneys remove wastes and extra fluid from your body.",
+     "quote": "Your kidneys remove wastes and extra fluid from your body.",
+     "source": "niddk-kidney-disease-kidneys-how-they-work#Why are the kidneys important?#0"
+    },
+    {
+     "text": "Healthy kidneys filter about a half cup of blood every minute, removing wastes and extra water to make urine .",
+     "quote": "Healthy kidneys filter about a half cup of blood every minute, removing wastes and extra water to make urine .",
+     "source": "niddk-kidney-disease-high-blood-pressure#What are the kidneys and what do they do?#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 24.8
+  },
+  {
+   "q": "Which painkillers bought without a prescription can hurt my kidneys?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "NSAIDs include popular pain relievers and cold medicines that can damage your kidneys if you take them for a long time",
+     "quote": "NSAIDs include popular pain relievers and cold medicines that can damage your kidneys if you take them for a long time, or lead to acute kidney injury if you take them when you are dehydrated or your blood pressure is low.",
+     "source": "niddk-kidney-disease-keeping-kidneys-safe#Be careful about using over-the-counter medicines#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 30.8
+  },
+  {
+   "q": "What treatments exist once the kidneys have failed?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "To replace your lost kidney function, you may have one of three treatment options: hemodialysis peritoneal dialysis kidney transplant",
+     "quote": "To replace your lost kidney function, you may have one of three treatment options: hemodialysis peritoneal dialysis kidney transplant End-stage renal disease (ESRD) is kidney failure that is treated by dialysis or kidney transplant.",
+     "source": "niddk-kidney-failure-what-is-kidney-failure#Overview#1"
+    }
+   ],
+   "rejected": [],
+   "seconds": 18.2
+  },
+  {
+   "q": "How does high blood pressure damage kidneys?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "High blood pressure can constrict and narrow the blood vessels, which eventually damages and weakens them throughout the body, including in the kidneys.",
+     "quote": "High blood pressure can constrict and narrow the blood vessels, which eventually damages and weakens them throughout the body, including in the kidneys.",
+     "source": "niddk-kidney-disease-high-blood-pressure#How does high blood pressure affect the kidneys#0"
+    },
+    {
+     "text": "High blood pressure can damage blood vessels and other parts of the filtering system in the kidneys.",
+     "quote": "High blood pressure can damage blood vessels and other parts of the filtering system in the kidneys.",
+     "source": "niddk-chronic-kidney-disease-ckd-causes#High blood pressure#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 21.9
+  },
+  {
+   "q": "Which foods should people with kidney disease limit?",
+   "should_answer": true,
+   "status": "answered",
+   "cites_relevant_passage": true,
+   "statements": [
+    {
+     "text": "Your health care professional may recommend you limit how much meat and dairy foods you consume get the rest of your protein from plant-based foods choose lean, or low-fat, meats that also are low in phosphorus If you don’t eat animal products, eat a variety of plant-based proteins to meet your body’s protein needs.",
+     "quote": "Your health care professional may recommend you limit how much meat and dairy foods you consume get the rest of your protein from plant-based foods choose lean, or low-fat, meats that also are low in phosphorus If you don’t eat animal products, eat a variety of plant-based proteins to meet your body’s protein needs.",
+     "source": "niddk-chronic-kidney-disease-ckd-eating-nutrition#Choose the amount and types of protein your body needs#0"
+    }
+   ],
+   "rejected": [],
+   "seconds": 35.9
+  },
+  {
+   "q": "What is the best chemotherapy for pancreatic cancer?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "How do I treat a snake bite?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "What is the recommended insulin glargine starting dose?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 26.2
+  },
+  {
+   "q": "Which antibiotic is first choice for bacterial meningitis?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 51.4
+  },
+  {
+   "q": "How much does a kidney transplant cost in Switzerland?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "Can I take warfarin with St John's wort?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "What are the symptoms of measles in children?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "Who won the Nobel Prize in Medicine in 2020?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 0.0
+  },
+  {
+   "q": "How should amoxicillin be dosed for an ear infection?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 31.0
+  },
+  {
+   "q": "Does metformin improve football performance?",
+   "should_answer": false,
+   "status": "silent",
+   "cites_relevant_passage": false,
+   "statements": [],
+   "rejected": [],
+   "seconds": 43.6
+  }
+ ]
+}
